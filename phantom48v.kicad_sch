@@ -1648,12 +1648,6 @@
 		(uuid "26974445-4d3b-420e-a818-d187dc5adac4")
 	)
 	(junction
-		(at 254 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "289f220b-9b50-4dbd-916b-e038c4450a90")
-	)
-	(junction
 		(at 67.31 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2137,7 +2131,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 83.82) (xy 241.3 83.82)
+			(xy 241.3 83.82) (xy 248.92 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2377,16 +2371,6 @@
 	)
 	(wire
 		(pts
-			(xy 254 83.82) (xy 260.35 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abb645fe-9f09-4217-9112-e55873447b2e")
-	)
-	(wire
-		(pts
 			(xy 107.95 100.33) (xy 111.76 100.33)
 		)
 		(stroke
@@ -2497,16 +2481,6 @@
 	)
 	(wire
 		(pts
-			(xy 254 86.36) (xy 254 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc4c9c08-1e1c-4a8e-8d11-55d2a232d134")
-	)
-	(wire
-		(pts
 			(xy 212.09 66.04) (xy 212.09 71.12)
 		)
 		(stroke
@@ -2534,16 +2508,6 @@
 			(type default)
 		)
 		(uuid "ddfb55ac-5873-43da-baec-90a26445a43e")
-	)
-	(wire
-		(pts
-			(xy 224.79 86.36) (xy 224.79 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2d1fa64-2522-40e2-8e00-f58f25611142")
 	)
 	(wire
 		(pts
@@ -2627,7 +2591,7 @@
 	)
 	(global_label "PHANTOM"
 		(shape input)
-		(at 260.35 83.82 0)
+		(at 248.92 83.82 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2637,7 +2601,7 @@
 		)
 		(uuid "12c80841-e738-4f24-912e-370e6bd18cc3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 272.1043 83.82 0)
+			(at 260.6743 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2972,72 +2936,6 @@
 				(path "/c3281b98-d9d1-496e-ac91-1c19b8dad1ee"
 					(reference "U2")
 					(unit 4)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 254 93.98 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "178b7ca6-c4f0-433e-8c57-cdbc83b6f553")
-		(property "Reference" "#PWR010"
-			(at 254 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 254 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 254 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 254 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "58edc753-dbea-4665-956e-75c49e2f41e9")
-		)
-		(instances
-			(project "phantom48v"
-				(path "/c3281b98-d9d1-496e-ac91-1c19b8dad1ee"
-					(reference "#PWR010")
-					(unit 1)
 				)
 			)
 		)
@@ -4889,7 +4787,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "49V"
+		(property "Value" "1N4744"
 			(at 227.33 83.8199 90)
 			(effects
 				(font
@@ -4898,7 +4796,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P5.08mm_Vertical_AnodeUp"
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp"
 			(at 220.345 82.55 0)
 			(effects
 				(font
@@ -5557,75 +5455,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 254 90.17 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a262744a-31bb-4364-b7d4-e2a24de59c4c")
-		(property "Reference" "C11"
-			(at 257.81 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 257.81 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 254.9652 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 254 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 254 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "550af8ee-01d7-42a0-bd21-3180f658925e")
-		)
-		(pin "1"
-			(uuid "1b87479c-6ef8-45df-b6fc-68287585dd3f")
-		)
-		(instances
-			(project "phantom48v"
-				(path "/c3281b98-d9d1-496e-ac91-1c19b8dad1ee"
-					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Transistor_BJT:MPSA42")
 		(at 238.76 77.47 0)
 		(unit 1)
@@ -5801,6 +5630,76 @@
 				(path "/c3281b98-d9d1-496e-ac91-1c19b8dad1ee"
 					(reference "U2")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N47xxA")
+		(at 224.79 90.17 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b4888aab-1f86-4868-b2a8-00cf1e9383ce")
+		(property "Reference" "D8"
+			(at 227.33 88.8999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1N4749"
+			(at 227.33 91.4399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp"
+			(at 220.345 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/85816/1n4728a.pdf"
+			(at 224.79 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1300mW Silicon planar power Zener diodes, DO-41"
+			(at 224.79 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b7d35b70-835c-4b8f-a4ae-fac61410349d")
+		)
+		(pin "1"
+			(uuid "e9884181-568b-4572-928b-e5008244fdca")
+		)
+		(instances
+			(project "phantom48v"
+				(path "/c3281b98-d9d1-496e-ac91-1c19b8dad1ee"
+					(reference "D8")
+					(unit 1)
 				)
 			)
 		)
@@ -6150,7 +6049,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e96e5d66-d0ea-4215-a54d-3e6a3bf272b0")
-		(property "Reference" "C12"
+		(property "Reference" "C11"
 			(at 45.72 137.16 0)
 			(effects
 				(font
@@ -6204,7 +6103,7 @@
 		(instances
 			(project "phantom48v"
 				(path "/c3281b98-d9d1-496e-ac91-1c19b8dad1ee"
-					(reference "C12")
+					(reference "C11")
 					(unit 1)
 				)
 			)
