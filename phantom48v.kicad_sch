@@ -2024,6 +2024,12 @@
 		(uuid "205bd40a-b80d-46a6-97db-c10ce8968f45")
 	)
 	(junction
+		(at 224.79 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "49a89024-c19b-4d20-ace6-2225122d682d")
+	)
+	(junction
 		(at 144.78 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2034,12 +2040,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "581e41ba-fe6d-4952-bf32-66ebfe8bc98c")
-	)
-	(junction
-		(at 224.79 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e74ae46-cdb4-4179-b174-8e44b995ab55")
 	)
 	(junction
 		(at 54.61 130.81)
@@ -2847,16 +2847,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 58.42) (xy 224.79 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9390b8db-e1c9-4d58-8e1b-18dd3e1210ed")
-	)
-	(wire
-		(pts
 			(xy 144.78 148.59) (xy 144.78 135.89)
 		)
 		(stroke
@@ -2874,16 +2864,6 @@
 			(type default)
 		)
 		(uuid "953de8fe-af0a-45ba-b6c7-ca870380084c")
-	)
-	(wire
-		(pts
-			(xy 224.79 73.66) (xy 224.79 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "964ca6c9-6b01-41b0-a1e2-6bf04543e984")
 	)
 	(wire
 		(pts
@@ -3064,6 +3044,16 @@
 			(type default)
 		)
 		(uuid "c3b1031c-7306-4e00-8056-050561bfd871")
+	)
+	(wire
+		(pts
+			(xy 224.79 58.42) (xy 224.79 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6ad190b-bb13-4def-b7a9-039de2999413")
 	)
 	(wire
 		(pts
@@ -6885,7 +6875,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N47xxA")
-		(at 224.79 69.85 270)
+		(at 224.79 63.5 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6894,7 +6884,7 @@
 		(fields_autoplaced yes)
 		(uuid "b4888aab-1f86-4868-b2a8-00cf1e9383ce")
 		(property "Reference" "D8"
-			(at 227.33 68.5799 90)
+			(at 227.33 62.2299 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6902,8 +6892,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4749"
-			(at 227.33 71.1199 90)
+		(property "Value" "1N4745"
+			(at 227.33 64.7699 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6911,8 +6901,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P3.81mm_Vertical_AnodeUp"
-			(at 220.345 69.85 0)
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp"
+			(at 220.345 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6921,7 +6911,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85816/1n4728a.pdf"
-			(at 224.79 69.85 0)
+			(at 224.79 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6930,7 +6920,7 @@
 			)
 		)
 		(property "Description" "1300mW Silicon planar power Zener diodes, DO-41"
-			(at 224.79 69.85 0)
+			(at 224.79 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6948,6 +6938,76 @@
 			(project "phantom48v"
 				(path "/c3281b98-d9d1-496e-ac91-1c19b8dad1ee"
 					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N47xxA")
+		(at 224.79 71.12 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b8b45cd8-7fff-4d8e-a6b3-708b5cef4ad5")
+		(property "Reference" "D9"
+			(at 227.33 69.8499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1N4749"
+			(at 227.33 72.3899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp"
+			(at 220.345 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/85816/1n4728a.pdf"
+			(at 224.79 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1300mW Silicon planar power Zener diodes, DO-41"
+			(at 224.79 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "78888570-0614-402d-a5ed-e32b688d38b0")
+		)
+		(pin "1"
+			(uuid "a4df4a16-9ecc-4571-997a-6db87010189d")
+		)
+		(instances
+			(project "phantom48v"
+				(path "/c3281b98-d9d1-496e-ac91-1c19b8dad1ee"
+					(reference "D9")
 					(unit 1)
 				)
 			)
